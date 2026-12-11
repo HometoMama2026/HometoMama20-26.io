@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home to Mama · Un lugar para ti, un hogar para tu corazón</title>
+<link rel="icon" href="logo-icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/" aria-label="Home to Mama, inicio">
+    <img src="logo-icono.png" alt="" width="46" height="46">
+    <span>HOME TO M<i>A</i>MA</span>
+  </a>
+  <nav id="nav"><a href="#servicios">Servicios</a><a href="#infantil">Cuidado infantil</a><a href="#membresias">Membresías</a><a href="#horarios">Horarios</a></nav>
+  <a class="admlink" href="#/admin">🔒 Administración</a>
+  <div class="acct" id="acct"></div>
+</header>
+
+<main id="public">
+  <section class="hero">
+    <div>
+      <p class="kicker">Centro integral de bienestar materno y desarrollo infantil</p>
+      <h1>Un lugar para ti, un hogar para tu corazón.</h1>
+      <p class="lead">Yoga, spa, talleres y cafetería para ti. Un espacio seguro, por edades, para tus hijos. Todo bajo el mismo techo.</p>
+      <div class="cta"><a class="btn" href="#membresias">Elige tu membresía</a><a class="btn ghost" href="#servicios">Conoce el centro</a></div>
+      <p class="hours-pill">Abierto de lunes a sábado, de 7:00 a.m. a 4:00 p.m.</p>
+    </div>
+    <div class="arch"><img src="logo.png" decoding="async" alt="Home to Mama: un lugar para ti, un hogar para tu corazón" width="585" height="405"></div>
+  </section>
+
+  <section id="servicios" class="sec">
+    <h2>Todo lo que necesitas, cerca de ti</h2>
+    <div class="areas">
+      <article class="a1"><h3>Bienestar</h3><p>Spa, masajes terapéuticos, tratamientos faciales, manicure y pedicure.</p></article>
+      <article class="a2"><h3>Deporte</h3><p>Yoga, Pilates, Zumba y entrenamiento funcional en clases de 60 minutos.</p></article>
+      <article class="a3"><h3>Comunidad</h3><p>Cafetería, salas de reuniones, club de lectura y encuentros entre madres.</p></article>
+      <article class="a4"><h3>Aprendizaje</h3><p>Talleres de emprendimiento, educación financiera, arte, crianza y desarrollo personal.</p></article>
+    </div>
+  </section>
+
+  <section id="infantil" class="sec soft">
+    <h2>Ellos juegan y aprenden mientras tú descansas</h2>
+    <p class="sub">Cuidado infantil de 6 meses a 12 años, con personal especializado y hasta 3 horas por reserva.</p>
+    <div class="ages" id="ages"></div>
+  </section>
+
+  <section id="membresias" class="sec">
+    <h2>Elige cómo quieres vivir Home to Mama</h2>
+    <p class="sub">La cafetería está abierta para todas las membresías; el consumo se paga aparte.</p>
+    <div class="plans" id="plans"></div>
+  </section>
+
+  <section id="horarios" class="sec soft two">
+    <div><h2>Horarios</h2><p class="big">Lunes a sábado<br>7:00 a.m. – 4:00 p.m.</p><p class="sub">Domingos cerrado.</p></div>
+    <div><h2>Cómo reservar</h2><ol class="steps"><li>Elige tu membresía.</li><li>Crea tu cuenta con correo y contraseña.</li><li>Escoge el día y la hora que te convienen.</li></ol></div>
+  </section>
+</main>
+
+<main id="admin" hidden></main>
+<footer><span>© Home to Mama · Boulevard Las Palmeras, km 63½, Sonzacate, Sonsonate</span></footer>
+<div id="modal" class="modal" hidden><div class="box" role="dialog" aria-modal="true"><button class="x" id="mx" aria-label="Cerrar">×</button><div id="mbody"></div></div></div>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
